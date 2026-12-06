@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+python-dotenv>=1.0
+pydantic[email]>=2.10
+python-multipart>=0.0.20
+pymongo>=4.10
+openai>=1.55
+langgraph>=1.0,<2.0
